@@ -1,0 +1,11 @@
+[package]
+name = "zeetris2"
+version = "0.1.0"
+edition = "2024"
+authors = ["Chen Siyuan <chensiyuan-2009@outlook.com>"]
+readme = "README.md"
+license = "MIT"
+
+[dependencies]
+anyhow = "1.0.102"
+sfml = { git = "https://github.com/jeremyletang/rust-sfml.git" }
